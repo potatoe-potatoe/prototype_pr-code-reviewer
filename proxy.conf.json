@@ -1,0 +1,20 @@
+{
+  "/ado-api": {
+    "target": "https://dev.azure.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/ado-api": "" 
+    },
+    "logLevel": "debug"
+  },
+  "/llm-api": {
+    "target": "<tbd>", 
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/llm-api": ""
+    },
+    "logLevel": "debug"
+  }
+}
